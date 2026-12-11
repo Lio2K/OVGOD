@@ -18,13 +18,11 @@
 
 ## English
 
-| | |
-|:--|:--|
-| **Matches count by themselves** | It looks at the end screen, like an OBS capture, and updates your streak and WIN / LOSS. If it isn't sure, it asks |
-| **One key fixes the last one** | `Ctrl+Alt+Numpad5` swaps win and loss |
-| **Clips** | Saves the last seconds of your game. 1080p30 for free |
-| **Plays well with others** | OBS, Stream Deck, Streamer.bot and text files |
-| **Stays out of the game** | It doesn't read or change the game's memory and injects nothing |
+- **Matches count by themselves.** It looks at the end screen, like an OBS capture, and updates your streak and WIN / LOSS. If it isn't sure, it asks.
+- **One key fixes the last one.** `Ctrl+Alt+Numpad5` swaps win and loss.
+- **Clips.** Saves the last seconds of your game. 1080p30 for free.
+- **Plays well with others.** OBS, Stream Deck, Streamer.bot and text files.
+- **Stays out of the game.** It doesn't read or change the game's memory and injects nothing.
 
 **20 overlays, 13 free. 30 styles, 7 free.** One click changes them all:
 
@@ -44,13 +42,11 @@ It updates itself. The installer isn't signed yet, so Windows may warn you: **Mo
 
 **Overlays para tu directo de Dead by Daylight.** Tú juegas; OVGOD cuenta las partidas.
 
-| | |
-|:--|:--|
-| **Las partidas cuentan solas** | Mira la pantalla final, como una captura de OBS, y actualiza tu racha y tu WIN / LOSS. Si duda, te pregunta |
-| **Una tecla corrige la última** | `Ctrl+Alt+Numpad5` cambia victoria por derrota |
-| **Clips** | Guarda los últimos segundos de tu partida. 1080p30 gratis |
-| **Se entiende con lo que ya usas** | OBS, Stream Deck, Streamer.bot y ficheros de texto |
-| **No toca el juego** | No lee ni cambia la memoria del juego y no inyecta nada |
+- **Las partidas cuentan solas.** Mira la pantalla final, como una captura de OBS, y actualiza tu racha y tu WIN / LOSS. Si duda, te pregunta.
+- **Una tecla corrige la última.** `Ctrl+Alt+Numpad5` cambia victoria por derrota.
+- **Clips.** Guarda los últimos segundos de tu partida. 1080p30 gratis.
+- **Se entiende con lo que ya usas.** OBS, Stream Deck, Streamer.bot y ficheros de texto.
+- **No toca el juego.** No lee ni cambia la memoria del juego y no inyecta nada.
 
 **20 overlays, 13 gratis. 30 estilos, 7 gratis.**
 
